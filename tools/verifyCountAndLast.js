@@ -26,12 +26,9 @@ async function main() {
   const rec = await contract.getRecord(last);
 
   console.log(`📦 getRecord(${last}):`, [
-    rec[0], // deviceId
-    rec[1], // humidity
-    rec[2], // weight
-    rec[3], // gas
-    rec[4], // dataHash
-    rec[5].toString(), // timestamp as string
+    rec[0],                 // deviceId
+    rec[1],                 // dataHash
+    rec[2].toString(),      // timestamp as string
   ]);
 }
 

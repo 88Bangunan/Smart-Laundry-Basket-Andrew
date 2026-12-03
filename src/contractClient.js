@@ -21,9 +21,7 @@ function getEnergyContract() {
   const abi = loadAbi(abiPath);
 
   const provider = new ethers.providers.JsonRpcProvider(networkUrl);
-  const wallet = ethers.Wallet.fromMnemonic(DEFAULT_HARDHAT_MNEMONIC).connect(
-    provider,
-  );
+  const wallet = ethers.Wallet.fromMnemonic(DEFAULT_HARDHAT_MNEMONIC).connect(provider);
 
   const contract = new ethers.Contract(address, abi, wallet);
   return { contract, provider, wallet };
