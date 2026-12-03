@@ -1,9 +1,15 @@
 {
   "_format": "hh-sol-cache-2",
   "files": {
+<<<<<<< HEAD
     "/Users/andrew/Documents/Semester 5/Collaborative Computing/Session11-CollaborativeComputing/smart-energy-iot/contracts/EnergyData.sol": {
       "lastModificationDate": 1795658118593,
       "contentHash": "5c2b0b638e4f6daa94785af270a0495a",
+=======
+    "C:\\Users\\steve\\OneDrive\\Pictures\\Documents\\Semester 5\\SmartIOTTesting-main\\contracts\\EnergyData.sol": {
+      "lastModificationDate": 1795660353578,
+      "contentHash": "621d3756646e7a32b1c10a1240f681ff",
+>>>>>>> upstream/main
       "sourceName": "contracts/EnergyData.sol",
       "solcConfig": {
         "version": "0.8.20",

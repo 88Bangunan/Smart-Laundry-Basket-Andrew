@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 // SPDX-License-Identifier: MIT
+=======
+>>>>>>> upstream/main
 pragma solidity ^0.8.0;
 
 contract EnergyData {
@@ -57,4 +60,8 @@ return (r.deviceId, r.humidity, r.weight, r.gas, r.dataHash, r.receivedAt);
 function getCount() public view returns (uint256) {
 return records.length;
 }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> upstream/main
